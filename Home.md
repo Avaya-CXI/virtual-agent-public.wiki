@@ -1,1 +1,11 @@
-Welcome to the virtual-agent-public wiki!
+
+This wiki is the main source of documentation for **CXI Developers** working with (or contributing to) the Virtual Agent project. 
+## Quick navigation
+
+| About Virtual Agent             |             User Guide             |             Setup Guide          | Technical Documentation                  |
+|----------------------------|----------------------------|-------------------------------|---------------------------|
+| [Virtual Agent Overview](virtual-agent-overview) | [Virtual Agent Reference Documentation](virtual-agent-reference-documentation) |  [Virtual Agent Setup](Setting-up-Virtual-Agent) | [Technical Documentation](virtual-agent-technical-documentation)|
+| Introducing Avaya Virtual Agent - why we built it and what it does | A step-by-step guide to setting up VA. | Detailed technical documentation on VA |
+
+
+[website]: http://virtual-agent.apps.avayacloud.com
