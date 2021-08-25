@@ -2,8 +2,8 @@
 
 * #### [Basic Call Info](#basic-call-info)
 * #### [Default Language Info](#Default-language-info-linked-to-call)
-* #### [User Input](#user-input)
-* #### [User Input History](#user-input-history)
+* #### [User Input](#User-Input)
+* #### [User Input History](#User-Input-History)
 * #### [UUI Headers](#uui-headers)
 * #### [Fulfillment Responses](#fulfillment-responses)
 * #### [Full Call Context](#full)
