@@ -1,4 +1,4 @@
-[**HOME**](home) **/** [**REFERENCE DOCUMENTATION**](virtual-agent-reference-documentation) **/** **CONDITIONS**
+[**HOME**](home) **/** [**REFERENCE DOCUMENTATION**](virtual-agent-reference-documentation) **/** **DATE OBJECT**
 
 
 When evaluating conditionals to match options, Virtual Agent allows you to access certain properties about time in order to create time dependent IVRs. All of these properties are in UTC time. Documentation for these properties/functions can be found here: https://developer.mozilla.org/en- US/docs/Web/JavaScript/Reference/Global_Objects/Date
