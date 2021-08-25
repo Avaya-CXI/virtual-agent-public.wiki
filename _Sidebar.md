@@ -6,7 +6,7 @@
 * [Overview](virtual-agent-overview)
 * [Setup Guide](setting-up-virtual-agent)
   + [For Users](setting-up-virtual-agent#for-users)
-
+* [User Guide](virtual-agent-user-documentation)
 
 # Help
 
