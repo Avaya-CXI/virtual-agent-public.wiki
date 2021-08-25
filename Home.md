@@ -4,7 +4,7 @@ This wiki is the main source of documentation for **using Virtual Agent**. Pleas
 
 | About Virtual Agent             |             User Guides             |             Setup Guide          | Extras                  |
 |----------------------------|----------------------------|-------------------------------|---------------------------|
-| [Virtual Agent Overview](virtual-agent-overview) | [Virtual Agent Reference Documentation](virtual-agent-reference-documentation) |  [Virtual Agent Setup](Setting-up-Virtual-Agent) | [Technical Documentation](virtual-agent-technical-documentation)|
+| [Virtual Agent Overview](virtual-agent-overview) | [Virtual Agent Reference Documentation](virtual-agent-reference-documentation) |  [Virtual Agent Setup](Setting-up-Virtual-Agent) | [Resources](extras)|
 | Introducing Avaya Virtual Agent - why we built it and what it does | Learn how to use the powerful features built into Virtual Agent | A step-by-step guide to setting up VA. | Demo tools and add-ons for Virtual Agent |
 
 
