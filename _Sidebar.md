@@ -7,6 +7,12 @@
 * [Setup Guide](setting-up-virtual-agent)
   + [For Users](setting-up-virtual-agent#for-users)
 * [User Guide](virtual-agent-user-documentation)
+  + [Call Context](call-context)
+  + [Conditions](conditions)
+  + [DATE Object](date-object)
+  + [Dialogflow CX](dialogflow-cx)
+  + [Object Value Replacement](object-value-replacement)
+  + [Say Prompt](say-prompt)
 
 # Help
 
