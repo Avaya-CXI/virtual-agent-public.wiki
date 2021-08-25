@@ -1,5 +1,5 @@
 
-This wiki is the main source of documentation for **CXI Developers** working with (or contributing to) the Virtual Agent project. 
+This wiki is the main source of documentation for **using Virtual Agent** 
 ## Quick navigation
 
 | About Virtual Agent             |             User Guide             |             Setup Guide          | Technical Documentation                  |
