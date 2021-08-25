@@ -8,7 +8,7 @@ All of these fields can be access in the conditional field by using DATE.propery
 
 ***
 
-| Date Property | Native Date function in Javascript* |
+| Date Property | Native Date function in Javascript |
 | ------------- | ----------------------------------- |
 | **year** | ` getUTCFullYear(); //2021`|
 | **monthNumeric** | `getUTCMonth(); //5 (0 = January)` |
