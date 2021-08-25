@@ -1,5 +1,5 @@
 
-This wiki is the main source of documentation for **using Virtual Agent** Please use this repository to create issues for any questions relating to Virtual Agent
+This wiki is the main source of documentation for **using Virtual Agent** Please use this repository to [create issues](https://github.com/Avaya-CXI/virtual-agent-public/issues) for any questions relating to Virtual Agent
 ## Quick navigation
 
 | About Virtual Agent             |             User Guide             |             Setup Guide          | Technical Documentation                  |
