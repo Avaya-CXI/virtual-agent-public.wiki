@@ -43,7 +43,7 @@ Any call that hits Virtual Agent will have a call context that gets created for 
 
 ### User Input
 * Did the user input DTMF or Speech? Did they provide and input at all?
-* They `type` field will either have the value of `dtmf` or 'speech'
+* They `type` field will either have the value of `dtmf` or `speech`.
 
 > `DTMF` gives you the value of whatever keys were pressed.
 
