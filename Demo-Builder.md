@@ -9,7 +9,7 @@ To get a better understanding of what each variable represents, viewing them in 
 | _"This is a_ `type` _from_ `company`_"_ | _"This is a courtesy notice from Megabank"_ | _"This is an appointment reminder from Healthcare.org"_ | 
 | _"If this is_ `firstName lastName`_, please enter your PIN for additional detail._ | _If this is Brian, please enter your PIN for additional detail._ | _If this is Brian, please enter your PIN for additional detail._ |
 | **PIN FAIL** _Please reenter your pin_ | **PIN FAIL** _Please reenter your pin_ | **PIN FAIL** _Please reenter your pin_ |
-| **PIN SUCCESS** `firstName` `lastName` _, your_ `issue` `regarding` `detail` `when`. <br /> `Question` | **PIN SUCCESS** _Brian Baumgart, your payment of $1234.56 was due on Tueasday, January 24_ | **PIN SUCCESS**_Brian Baumgart, you appointment with Dr Gogal is scheduled for our Yonkers office Thursday October 21 at 11:30 AM_ |
+| **PIN SUCCESS** `firstName` `lastName` _, your_ `issue` `regarding` `detail` `when`. <br /> `Question` | **PIN SUCCESS** _Brian Baumgart, your payment of $1234.56 was due on Tueasday, January 24_ | **PIN SUCCESS** _Brian Baumgart, you appointment with Dr Gogal is scheduled for our Yonkers office Thursday October 21 at 11:30 AM_ |
 
 
 ## Demo Variables
