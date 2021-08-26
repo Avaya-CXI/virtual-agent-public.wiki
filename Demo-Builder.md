@@ -5,7 +5,7 @@ Demos currently follow a strict script, however after a JSON configuration is ge
 ## Demo Variables
 
 | Variable | Description |
-| -------- | ----------- |
+| ----------- | ----------- |
 | `First Name` | First name of the person demoing |
 | `Last Name` | Last name of the person demoing |
 | `Type` | type of demo (e.g. _a courtesy notice_, _an appointment reminder_, _a friendly reminder_ ) |
