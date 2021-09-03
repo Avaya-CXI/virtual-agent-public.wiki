@@ -1,4 +1,4 @@
-The Virtual Agent Demo Builder is still in early stages. This Document is to search as reference documentation for the intended use of the application and context into what the fields in the main webform mean in the context of a custom demo.
+The [Virtual Agent Demo Builder](https://virtualagent.apps.avayacloud.com/demobuilder/) is still in early stages. This Document is to search as reference documentation for the intended use of the application and context into what the fields in the main webform mean in the context of a custom demo.
 
 Demos currently follow a strict script, however after a JSON configuration is generated and [imported to Virtual Agent](import-ivr).
 
