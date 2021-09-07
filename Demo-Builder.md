@@ -1,5 +1,7 @@
 The [Virtual Agent Demo Builder](https://virtualagent.apps.avayacloud.com/demobuilder/) is still in early stages. This Document is to search as reference documentation for the intended use of the application and context into what the fields in the main webform mean in the context of a custom demo.
 
+⚠️ Users currently can only have one demo number (number you are calling into the the demo with) pair to one Virtual Agent Number. If you set up a new configuration with the same demo number, your old Virtual Agent number will be overwritten. ⚠️ 
+
 Demos currently follow a strict script, however after a JSON configuration is generated and [imported to Virtual Agent](import-ivr).
 
 To get a better understanding of what each variable represents, viewing them in the base script and an example script provides the most context.
