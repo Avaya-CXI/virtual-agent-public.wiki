@@ -23,6 +23,6 @@ All of these fields can be access in the conditional field by using DATE.propery
 | **seconds** | `getUTCSeconds(); //if it is 1:07:45 it will return 45` |
 | **epoch** | `getTime(); //Seconds since epoch` |
 
-
+⚠️ The `DATE` Object is currently only accessible through the conditional expression editor, not the Integration or Prompt Fields.
 
 
