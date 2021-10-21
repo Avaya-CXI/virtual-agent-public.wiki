@@ -36,6 +36,9 @@
 
 [![Screen Shot 2021-08-25 at 6 53 17 AM](https://user-images.githubusercontent.com/23265287/130785936-951a853a-0fa8-4e91-8823-be2c15c5f988.png)](https://youtu.be/FkXKYioc7Cs)
 
+### Video Guide
+[![Screen Shot 2021-10-21 at 8 23 29 AM](https://user-images.githubusercontent.com/23265287/138286726-0472df37-25a6-4a11-89ea-01ffd439bbff.png)](https://youtu.be/SJ6zmjMCXdw)
+
 #### Configuring DialogFlow 
 coming soon...
 
