@@ -22,6 +22,8 @@
 
 ![Screen Shot 2021-08-25 at 6 55 52 AM](https://user-images.githubusercontent.com/23265287/130786448-de5ca22b-586e-4b9f-a777-64bd051e3151.png)
 
+### Video Guide
+![Screen Shot 2021-10-21 at 8 18 57 AM](https://user-images.githubusercontent.com/23265287/138285961-59acfd77-e8db-4bd0-9c4e-565cc5563306.png)
 
 ### Configure your new number on Virtual Agent
 * Go to [Virtual Agent](https://virtualagent.apps.avayacloud.com)
@@ -32,7 +34,7 @@
   - Choose the language and voice you want or leave it to the default English and male voice. 
   - Dialogflow configuration will shown later, do not worry about it for now.
 
-![Screen Shot 2021-08-25 at 6 53 17 AM](https://user-images.githubusercontent.com/23265287/130785936-951a853a-0fa8-4e91-8823-be2c15c5f988.png)
+[![Screen Shot 2021-08-25 at 6 53 17 AM](https://user-images.githubusercontent.com/23265287/130785936-951a853a-0fa8-4e91-8823-be2c15c5f988.png)](https://youtu.be/FkXKYioc7Cs)
 
 #### Configuring DialogFlow 
 coming soon...
