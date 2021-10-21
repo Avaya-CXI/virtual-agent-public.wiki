@@ -6,10 +6,6 @@
 
 ### Get a CPaaS Number from the [CPaaS Console](https://cloud.zang.io/v2/dashboard).
 
-
-[![watch the video](https://img.youtube.com/vi/KUpxpu7PohQ/maxresdefault.jpg)](https://youtu.be/KUpxpu7PohQ)
-
-
 * Click on `Numbers` in the left column.
 * Click on `Buy Numbers` in the left column.
 * Search for numbers with any critia you choose (you can leave the search field blank to get first available).
